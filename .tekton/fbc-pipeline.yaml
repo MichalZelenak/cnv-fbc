@@ -342,14 +342,14 @@ spec:
       runAfter:
         - build-image-index
       taskRef:
+        resolver: git
         params:
-          - name: name
-            value: validate-fbc
-          - name: bundle
-            value: quay.io/konflux-ci/tekton-catalog/task-validate-fbc:0.3@sha256:b050cb07c50075e69f8775fc9fdb4b117549bc5db5a1226b202b2dd2fef6e48b
-          - name: kind
-            value: task
-        resolver: bundles
+          - name: url
+            value: https://github.com/MichalZelenak/konflux-operator-tasks
+          - name: revision
+            value: 5446d7ad8b3ae3253af6b913d4e04fe0e5e1b863
+          - name: pathInRepo
+            value: task/validate-fbc/0.4/validate-fbc.yaml
       when:
         - input: $(params.skip-checks)
           operator: in
