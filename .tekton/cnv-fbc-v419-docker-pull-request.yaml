@@ -388,7 +388,7 @@ spec:
         - name: url
           value: https://github.com/MichalZelenak/konflux-operator-tasks
         - name: revision
-          value: 2fc409875392c4c4002dbb0c44ab453bb64f3a11
+          value: 5446d7ad8b3ae3253af6b913d4e04fe0e5e1b863
         - name: pathInRepo
           value: task/validate-fbc/0.4/validate-fbc.yaml
       when:
