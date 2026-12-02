@@ -6,5 +6,5 @@ metadata:
 spec:
   imageDigestMirrors:
   - mirrors:
-    - quay.io/openshift-virtualization/konflux-builds/v4-19
-    source: registry.redhat.io/container-native-virtualization
+    - quay.io/xdaile
+    source: registry.redhat.io/xdaile-auth-test

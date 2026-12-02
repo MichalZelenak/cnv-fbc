@@ -42398,3 +42398,73 @@
         }
     ]
 }
+{
+    "schema": "olm.bundle",
+    "name": "kubevirt-hyperconverged-operator.v4.19.0-auth-unauthorized-9002",
+    "package": "kubevirt-hyperconverged",
+    "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c",
+    "properties": [
+        {
+            "type": "olm.package",
+            "value": {
+                "packageName": "kubevirt-hyperconverged",
+                "version": "4.19.0-auth-unauthorized-9002"
+            }
+        },
+        {
+            "type": "olm.csv.metadata",
+            "value": {
+                "annotations": {},
+                "apiServiceDefinitions": {},
+                "crdDescriptions": {},
+                "description": "Auth UNAUTHORIZED repro bundle. relatedImage digests rewrite via IDMS to quay.io/xdaile/task-validate-fbc-auth.",
+                "displayName": "Auth Unauthorized Repro Bundle",
+                "installModes": [
+                    {
+                        "supported": true,
+                        "type": "OwnNamespace"
+                    },
+                    {
+                        "supported": true,
+                        "type": "SingleNamespace"
+                    },
+                    {
+                        "supported": false,
+                        "type": "MultiNamespace"
+                    },
+                    {
+                        "supported": false,
+                        "type": "AllNamespaces"
+                    }
+                ],
+                "labels": {},
+                "maintainers": [
+                    {
+                        "email": "demo@example.com",
+                        "name": "Demo"
+                    }
+                ],
+                "maturity": "alpha",
+                "provider": {
+                    "name": "Demo"
+                }
+            }
+        }
+    ],
+    "relatedImages": [
+        {
+            "name": "auth-unauthorized-fixture",
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+        }
+    ]
+}
+{
+    "schema": "olm.channel",
+    "name": "auth-unauthorized-repro",
+    "package": "kubevirt-hyperconverged",
+    "entries": [
+        {
+            "name": "kubevirt-hyperconverged-operator.v4.19.0-auth-unauthorized-9002"
+        }
+    ]
+}
