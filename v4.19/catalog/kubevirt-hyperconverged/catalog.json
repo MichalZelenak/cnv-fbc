@@ -5,15 +5,15 @@
 }
 {
     "schema": "olm.bundle",
-    "name": "kubevirt-hyperconverged-operator.v4.19.0-auth-parallel-9003",
+    "name": "kubevirt-hyperconverged-operator.v4.19.0-auth-parallel-9004",
     "package": "kubevirt-hyperconverged",
-    "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c",
+    "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:ba98ac577dd7fe18773ed72f3a1d208ac49bee6cb0044740cbb74c4e85fdfa8b",
     "properties": [
         {
             "type": "olm.package",
             "value": {
                 "packageName": "kubevirt-hyperconverged",
-                "version": "4.19.0-auth-parallel-9003"
+                "version": "4.19.0-auth-parallel-9004"
             }
         },
         {
@@ -22,8 +22,8 @@
                 "annotations": {},
                 "apiServiceDefinitions": {},
                 "crdDescriptions": {},
-                "description": "Parallel private-quay pull stress for mediatype UNAUTH repro.",
-                "displayName": "Auth Parallel Repro Bundle",
+                "description": "28 distinct private quay digests for parallel UNAUTH repro.",
+                "displayName": "Auth Parallel Multi-Digest Repro",
                 "installModes": [
                     {
                         "supported": true,
@@ -59,115 +59,115 @@
     "relatedImages": [
         {
             "name": "auth-parallel-01",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:ba98ac577dd7fe18773ed72f3a1d208ac49bee6cb0044740cbb74c4e85fdfa8b"
         },
         {
             "name": "auth-parallel-02",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:b37d2954f82d0e7339ce0d938d064cabd414c86a11958a27d360f49d0445112c"
         },
         {
             "name": "auth-parallel-03",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:82c3de3fa9826e90d8e7e37241f3941524d92c51ff2e33d3411b85673ae0c86b"
         },
         {
             "name": "auth-parallel-04",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:58cdd19167fe4d08c775319223873a9db03af0497b55ca53430cae373103c0f2"
         },
         {
             "name": "auth-parallel-05",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:0d450bc2be80a83a909bb05e54d7123505f97b86624bbe46347c80742c67ec60"
         },
         {
             "name": "auth-parallel-06",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:7cf8a8073b656133a9ceef6b3bd3bd18527c57d4f579a6502b6c0ccd126be7e0"
         },
         {
             "name": "auth-parallel-07",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:c908cb640e43f76535e5ce3904572e4afecc19a13579fddce35365e613c31661"
         },
         {
             "name": "auth-parallel-08",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:5bbdf9bba3ac9ff96de714a5ef30167e240c605f25ab7dbf55c7459ab4c53ee8"
         },
         {
             "name": "auth-parallel-09",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:4f3acff0ac5edb70f55532d093d0a0f2711f5bfe40ca46218d17e08efaf51f52"
         },
         {
             "name": "auth-parallel-10",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:d202c19e80705bfd8498485093ef8e889978e6ced3623d1d284924c315f21315"
         },
         {
             "name": "auth-parallel-11",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:6f55e3542aceb00c12421a7bfb01c0b5d358f2dc156b43ce238737de54a89963"
         },
         {
             "name": "auth-parallel-12",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:ebbc92f8dd4f1f9fcba8b736a2c6b80e12162656ad07a8005cc92dee72aeadd2"
         },
         {
             "name": "auth-parallel-13",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:66696dd198e13a62b37dcb266c2d2e08107b6cf7a638d652597fffb4446a19ec"
         },
         {
             "name": "auth-parallel-14",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:ce98cc7d8567a0b811525bba105ff2798aa80b52e8dfc56aac46a22269977fab"
         },
         {
             "name": "auth-parallel-15",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:0f978c72e838f68a1c7bc47bcbba9d69cdc6a8428025170ad8d38ae01840bb08"
         },
         {
             "name": "auth-parallel-16",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:39d2d7ac74421f28fde3601c69dab9a747b8a5dd724f1c1dc045446737e499fb"
         },
         {
             "name": "auth-parallel-17",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31f7ff2ff5d3a26cecfa13b8f48448429f06892a179e77c1b1111cf8fe3f89bb"
         },
         {
             "name": "auth-parallel-18",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:0690189c1214a2e435ad82e0ca6f9798865a5a8cf9cb0085533b8a7522a12fb1"
         },
         {
             "name": "auth-parallel-19",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:631258ba292f9df9a89ecf854a185522c474ba57679c4760b1ceb251610bab63"
         },
         {
             "name": "auth-parallel-20",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:5d7027749c84a8949de472fd020f7a67cfb23f623e37766b4a7baeab91d1db50"
         },
         {
             "name": "auth-parallel-21",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:ac3f60f584d5c18248dddeecf4c181ff276de1516ad5096b6887428bffa61c1a"
         },
         {
             "name": "auth-parallel-22",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:7a1e19294b23363272d7cb5df693054ff9743a0d4bd4b510d85ef93c4df8cfbd"
         },
         {
             "name": "auth-parallel-23",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:1dcd2eb459f8109a91b801fa3d9fb73abd5789a9c0663b02dd140129b854d19e"
         },
         {
             "name": "auth-parallel-24",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:6988aa3008e4f0a037c1839113f09b3c86c55aad8fe624349d6752a5eddf8151"
         },
         {
             "name": "auth-parallel-25",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:2341371ae3d61619616b1d1b3de55038ca17ca72116d3f1fd8314e9e3aef0d67"
         },
         {
             "name": "auth-parallel-26",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:b6e31dc79f4c1e106b87493944059092df1a0913335b464679865d2ddbcb45e1"
         },
         {
             "name": "auth-parallel-27",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:fdf30b8484d179e2b23089c5f557ca0582e60caa4e91dee3166e0bfea43aceea"
         },
         {
             "name": "auth-parallel-28",
-            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:31804b762aff35ccf66a9d47ab6ea7a1784974a9b3a0b7e2e54b7201ad15b93c"
+            "image": "registry.redhat.io/xdaile-auth-test/task-validate-fbc-auth@sha256:1faa23ab18d266cc6b29d3e32035dbb0177a1d15e89e54837b39632a72b7304f"
         }
     ]
 }
@@ -177,7 +177,7 @@
     "package": "kubevirt-hyperconverged",
     "entries": [
         {
-            "name": "kubevirt-hyperconverged-operator.v4.19.0-auth-parallel-9003"
+            "name": "kubevirt-hyperconverged-operator.v4.19.0-auth-parallel-9004"
         }
     ]
 }
