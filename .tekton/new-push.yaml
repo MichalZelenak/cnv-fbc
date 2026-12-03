@@ -332,9 +332,7 @@ spec:
         resolver: git
         params:
         - name: url
-          value: https://github.com/MichalZelenak/konflux-operator-tasks
-        - name: revision
-          value: 540a1b82d65dc6f2d3066b0172c69d3786c338ed
+          	b2d5fc9bb57dbe0fd3b1f77a18a059f8fcf8271
         - name: pathInRepo
           value: task/validate-fbc/0.3/validate-fbc.yaml
       when:
