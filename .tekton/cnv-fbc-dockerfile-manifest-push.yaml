@@ -11,9 +11,9 @@ metadata:
       == "konflux-cnv-fbc-stage-v419-list-docker"
   labels:
     appstudio.openshift.io/application: konflux-demo-cnv-fbc
-    appstudio.openshift.io/component: cnv-fbc-v419-oci
+    appstudio.openshift.io/component: cnv-fbc-dockerfile-manifest
     pipelines.appstudio.openshift.io/type: build
-  name: cnv-fbc-stage-v419-on-push
+  name: cnv-fbc-dockerfile-manifest-on-push
   namespace: mzelenak-tenant
 spec:
   params:
@@ -22,7 +22,7 @@ spec:
   - name: revision
     value: '{{revision}}'
   - name: output-image
-    value: quay.io/redhat-user-workloads/mzelenak-tenant/cnv-fbc-v419-oci:{{revision}}
+    value: quay.io/redhat-user-workloads/mzelenak-tenant/cnv-fbc-dockerfile-manifest:{{revision}}
   - name: build-platforms
     value:
     - linux/x86_64
@@ -449,7 +449,7 @@ spec:
     - name: netrc
       optional: true
   taskRunTemplate:
-    serviceAccountName: build-pipeline-cnv-fbc-v419-oci
+    serviceAccountName: build-pipeline-cnv-fbc-dockerfile-manifest
   workspaces:
   - name: git-auth
     secret:
