@@ -8,7 +8,7 @@ metadata:
     pipelinesascode.tekton.dev/cancel-in-progress: "false"
     pipelinesascode.tekton.dev/max-keep-runs: "3"
     pipelinesascode.tekton.dev/on-cel-expression: event == "push" && target_branch
-      == "konflux-cnv-fbc-stage-v419"
+      == "konflux-cnv-fbc-stage-v419-list-docker"
   labels:
     appstudio.openshift.io/application: konflux-demo-cnv-fbc
     appstudio.openshift.io/component: cnv-fbc-v419-oci
